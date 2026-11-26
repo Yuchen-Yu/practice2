@@ -1227,7 +1227,7 @@ def main():
         run_animation = st.button(
             "▶ Animate",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         )
 
     with speed_col:
@@ -1256,7 +1256,7 @@ def main():
 
     def draw_frame(i):
         fig = make_dynamic_figure(oceanic, continental, p, int(i))
-        plot_slot.pyplot(fig, use_container_width=True)
+        plot_slot.pyplot(fig, width="stretch")
         plt.close(fig)
 
         time_slot.caption(
